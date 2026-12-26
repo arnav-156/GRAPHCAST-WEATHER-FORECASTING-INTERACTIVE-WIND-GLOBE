@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "graphcast-wind-globe"
+version = "0.1.0"
+description = "Local 10-day GraphCast forecasts, verified against ERA5, on an interactive wind globe"
+requires-python = "==3.11.*"
+dependencies = [
+    # Upstream HEAD renamed the package to `weathernext`; v0.1.1 is the pinned
+    # release that still ships `graphcast` with GraphCast-era dependencies.
+    "graphcast @ git+https://github.com/google-deepmind/graphcast@v0.1.1",
+    "jax==0.4.30",
+    "jaxlib==0.4.30",
+    "dm-haiku==0.0.13",  # 0.0.17 needs jax.core.take_current_trace, absent in jax 0.4.30
+    "chex==0.1.87",
+    "numpy<2",
+    "pandas==2.2.3",  # pandas 3 postdates xarray 2024.11
+    "xarray==2024.11.0",
+    "netCDF4",
+    "zarr==2.18.3",  # xarray 2024.11 calls Group.create(exists_ok=...), gone in zarr 3.1
+    "numcodecs<0.16",
+    "fastapi",
+    "uvicorn",
+    "psutil",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "httpx"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "assets: needs the downloaded weights / ERA5 sample",
+    "slow: runs the real model (minutes on CPU)",
+]
+filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

@@ -1,0 +1,14 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "globe",
+      "runtimeExecutable": ".venv/Scripts/python.exe",
+      "runtimeArgs": [
+        "scripts/demo.py",
+        "--no-browser"
+      ],
+      "port": 8000
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "file": "models/graphcast_small/params.npz",
+    "source": "gs://dm_graphcast/graphcast/params/GraphCast_small - ERA5 1979-2015 - resolution 1.0 - pressure levels 13 - mesh 2to5 - precipitation input and output.npz",
+    "bytes": 144041078,
+    "md5_base64": "P1mpXrkp4g+QadUm53CrRQ==",
+    "gcs_updated": "2024-12-04T15:08:10.721Z"
+  },
+  {
+    "file": "models/normalization/mean_by_level.nc",
+    "source": "gs://dm_graphcast/graphcast/stats/mean_by_level.nc",
+    "bytes": 5776,
+    "md5_base64": "7oRQdg7rjxivZKfgooIJ4A==",
+    "gcs_updated": "2024-12-04T15:08:30.441Z"
+  },
+  {
+    "file": "models/normalization/stddev_by_level.nc",
+    "source": "gs://dm_graphcast/graphcast/stats/stddev_by_level.nc",
+    "bytes": 5776,
+    "md5_base64": "IufRTNuF8VoLEvuMiPfyuA==",
+    "gcs_updated": "2024-12-04T15:08:30.890Z"
+  },
+  {
+    "file": "models/normalization/diffs_stddev_by_level.nc",
+    "source": "gs://dm_graphcast/graphcast/stats/diffs_stddev_by_level.nc",
+    "bytes": 4416,
+    "md5_base64": "THJe+y35LXDTIEguPpmMig==",
+    "gcs_updated": "2024-12-04T15:08:29.980Z"
+  },
+  {
+    "file": "models/LICENSE",
+    "source": "gs://dm_graphcast/LICENSE",
+    "bytes": 18649,
+    "md5_base64": "CSDepouCyiDpaC8+2PW+JA==",
+    "gcs_updated": "2026-08-06T12:24:10.448Z"
+  },
+  {
+    "file": "data/raw/source-era5_date-2022-01-01_res-1.0_levels-13_steps-40.nc",
+    "source": "gs://dm_graphcast/graphcast/dataset/source-era5_date-2022-01-01_res-1.0_levels-13_steps-40.nc",
+    "bytes": 920064116,
+    "md5_base64": "3K1KB3KI0Cii70aB7k0U1g==",
+    "gcs_updated": "2024-12-04T15:09:10.633Z"
+  }
+]
