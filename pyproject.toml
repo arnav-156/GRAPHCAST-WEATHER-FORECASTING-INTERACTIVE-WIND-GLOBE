@@ -37,5 +37,6 @@ testpaths = ["tests"]
 markers = [
     "assets: needs the downloaded weights / ERA5 sample",
     "slow: runs the real model (minutes on CPU)",
+    "network: downloads a few MB from the public archive",
 ]
 filterwarnings = ["ignore::DeprecationWarning", "ignore::FutureWarning"]

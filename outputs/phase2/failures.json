@@ -1,0 +1,3729 @@
+{
+ "cases": 24,
+ "metric": "wind10m_vector_rmse",
+ "ranking_by_day": {
+  "1": [
+   {
+    "case": "gcs-20200107T18",
+    "season": "DJF",
+    "graphcast": 1.245,
+    "persistence": 6.295,
+    "climatology": 5.517,
+    "share_of_persistence_error_removed": 0.802
+   },
+   {
+    "case": "gcs-20201107T18",
+    "season": "SON",
+    "graphcast": 1.257,
+    "persistence": 6.528,
+    "climatology": 5.535,
+    "share_of_persistence_error_removed": 0.807
+   },
+   {
+    "case": "gcs-20210302T06",
+    "season": "MAM",
+    "graphcast": 1.261,
+    "persistence": 6.245,
+    "climatology": 5.982,
+    "share_of_persistence_error_removed": 0.798
+   },
+   {
+    "case": "gcs-20211019T06",
+    "season": "SON",
+    "graphcast": 1.271,
+    "persistence": 6.378,
+    "climatology": 5.734,
+    "share_of_persistence_error_removed": 0.801
+   },
+   {
+    "case": "gcs-20220701T06",
+    "season": "JJA",
+    "graphcast": 1.271,
+    "persistence": 6.337,
+    "climatology": 5.476,
+    "share_of_persistence_error_removed": 0.799
+   },
+   {
+    "case": "gcs-20220219T18",
+    "season": "DJF",
+    "graphcast": 1.274,
+    "persistence": 6.638,
+    "climatology": 5.661,
+    "share_of_persistence_error_removed": 0.808
+   },
+   {
+    "case": "gcs-20210828T18",
+    "season": "JJA",
+    "graphcast": 1.277,
+    "persistence": 6.253,
+    "climatology": 5.657,
+    "share_of_persistence_error_removed": 0.796
+   },
+   {
+    "case": "gcs-20200925T06",
+    "season": "SON",
+    "graphcast": 1.278,
+    "persistence": 5.824,
+    "climatology": 5.467,
+    "share_of_persistence_error_removed": 0.78
+   },
+   {
+    "case": "gcs-20220923T18",
+    "season": "SON",
+    "graphcast": 1.289,
+    "persistence": 6.176,
+    "climatology": 5.564,
+    "share_of_persistence_error_removed": 0.791
+   },
+   {
+    "case": "gcs-20210505T18",
+    "season": "MAM",
+    "graphcast": 1.292,
+    "persistence": 5.943,
+    "climatology": 5.407,
+    "share_of_persistence_error_removed": 0.783
+   },
+   {
+    "case": "gcs-20180810T06",
+    "season": "JJA",
+    "graphcast": 1.297,
+    "persistence": 6.433,
+    "climatology": 5.974,
+    "share_of_persistence_error_removed": 0.798
+   },
+   {
+    "case": "gcs-20191002T18",
+    "season": "SON",
+    "graphcast": 1.298,
+    "persistence": 6.157,
+    "climatology": 5.623,
+    "share_of_persistence_error_removed": 0.789
+   },
+   {
+    "case": "gcs-20180609T18",
+    "season": "JJA",
+    "graphcast": 1.3,
+    "persistence": 6.183,
+    "climatology": 5.764,
+    "share_of_persistence_error_removed": 0.79
+   },
+   {
+    "case": "gcs-20220426T06",
+    "season": "MAM",
+    "graphcast": 1.305,
+    "persistence": 6.511,
+    "climatology": 5.797,
+    "share_of_persistence_error_removed": 0.8
+   },
+   {
+    "case": "gcs-20181123T06",
+    "season": "SON",
+    "graphcast": 1.311,
+    "persistence": 5.98,
+    "climatology": 5.681,
+    "share_of_persistence_error_removed": 0.781
+   },
+   {
+    "case": "gcs-20180315T18",
+    "season": "MAM",
+    "graphcast": 1.312,
+    "persistence": 6.605,
+    "climatology": 5.837,
+    "share_of_persistence_error_removed": 0.801
+   },
+   {
+    "case": "gcs-20190726T18",
+    "season": "JJA",
+    "graphcast": 1.317,
+    "persistence": 5.964,
+    "climatology": 5.362,
+    "share_of_persistence_error_removed": 0.779
+   },
+   {
+    "case": "gcs-20190511T06",
+    "season": "MAM",
+    "graphcast": 1.319,
+    "persistence": 6.329,
+    "climatology": 5.563,
+    "share_of_persistence_error_removed": 0.792
+   },
+   {
+    "case": "gcs-20221220T18",
+    "season": "DJF",
+    "graphcast": 1.324,
+    "persistence": 6.0,
+    "climatology": 5.837,
+    "share_of_persistence_error_removed": 0.779
+   },
+   {
+    "case": "gcs-20200414T18",
+    "season": "MAM",
+    "graphcast": 1.329,
+    "persistence": 6.015,
+    "climatology": 5.851,
+    "share_of_persistence_error_removed": 0.779
+   },
+   {
+    "case": "gcs-20190224T06",
+    "season": "DJF",
+    "graphcast": 1.34,
+    "persistence": 7.072,
+    "climatology": 6.16,
+    "share_of_persistence_error_removed": 0.811
+   },
+   {
+    "case": "gcs-20191222T06",
+    "season": "DJF",
+    "graphcast": 1.349,
+    "persistence": 5.763,
+    "climatology": 5.573,
+    "share_of_persistence_error_removed": 0.766
+   },
+   {
+    "case": "gcs-20180113T06",
+    "season": "DJF",
+    "graphcast": 1.352,
+    "persistence": 5.709,
+    "climatology": 5.749,
+    "share_of_persistence_error_removed": 0.763
+   },
+   {
+    "case": "gcs-20200621T06",
+    "season": "JJA",
+    "graphcast": 1.362,
+    "persistence": 6.147,
+    "climatology": 5.483,
+    "share_of_persistence_error_removed": 0.778
+   }
+  ],
+  "3": [
+   {
+    "case": "gcs-20220219T18",
+    "season": "DJF",
+    "graphcast": 2.079,
+    "persistence": 7.483,
+    "climatology": 5.574,
+    "share_of_persistence_error_removed": 0.722
+   },
+   {
+    "case": "gcs-20190726T18",
+    "season": "JJA",
+    "graphcast": 2.153,
+    "persistence": 7.53,
+    "climatology": 5.318,
+    "share_of_persistence_error_removed": 0.714
+   },
+   {
+    "case": "gcs-20200107T18",
+    "season": "DJF",
+    "graphcast": 2.166,
+    "persistence": 7.302,
+    "climatology": 5.698,
+    "share_of_persistence_error_removed": 0.703
+   },
+   {
+    "case": "gcs-20200621T06",
+    "season": "JJA",
+    "graphcast": 2.186,
+    "persistence": 7.369,
+    "climatology": 5.434,
+    "share_of_persistence_error_removed": 0.703
+   },
+   {
+    "case": "gcs-20180810T06",
+    "season": "JJA",
+    "graphcast": 2.203,
+    "persistence": 7.714,
+    "climatology": 5.393,
+    "share_of_persistence_error_removed": 0.714
+   },
+   {
+    "case": "gcs-20190511T06",
+    "season": "MAM",
+    "graphcast": 2.224,
+    "persistence": 7.488,
+    "climatology": 5.704,
+    "share_of_persistence_error_removed": 0.703
+   },
+   {
+    "case": "gcs-20210828T18",
+    "season": "JJA",
+    "graphcast": 2.25,
+    "persistence": 7.387,
+    "climatology": 5.473,
+    "share_of_persistence_error_removed": 0.695
+   },
+   {
+    "case": "gcs-20200925T06",
+    "season": "SON",
+    "graphcast": 2.263,
+    "persistence": 8.044,
+    "climatology": 5.782,
+    "share_of_persistence_error_removed": 0.719
+   },
+   {
+    "case": "gcs-20201107T18",
+    "season": "SON",
+    "graphcast": 2.265,
+    "persistence": 7.519,
+    "climatology": 5.408,
+    "share_of_persistence_error_removed": 0.699
+   },
+   {
+    "case": "gcs-20220426T06",
+    "season": "MAM",
+    "graphcast": 2.28,
+    "persistence": 7.912,
+    "climatology": 5.679,
+    "share_of_persistence_error_removed": 0.712
+   },
+   {
+    "case": "gcs-20180315T18",
+    "season": "MAM",
+    "graphcast": 2.28,
+    "persistence": 8.277,
+    "climatology": 6.188,
+    "share_of_persistence_error_removed": 0.724
+   },
+   {
+    "case": "gcs-20211019T06",
+    "season": "SON",
+    "graphcast": 2.292,
+    "persistence": 8.011,
+    "climatology": 5.593,
+    "share_of_persistence_error_removed": 0.714
+   },
+   {
+    "case": "gcs-20221220T18",
+    "season": "DJF",
+    "graphcast": 2.298,
+    "persistence": 8.085,
+    "climatology": 5.94,
+    "share_of_persistence_error_removed": 0.716
+   },
+   {
+    "case": "gcs-20200414T18",
+    "season": "MAM",
+    "graphcast": 2.307,
+    "persistence": 7.545,
+    "climatology": 5.646,
+    "share_of_persistence_error_removed": 0.694
+   },
+   {
+    "case": "gcs-20180609T18",
+    "season": "JJA",
+    "graphcast": 2.33,
+    "persistence": 7.76,
+    "climatology": 5.825,
+    "share_of_persistence_error_removed": 0.7
+   },
+   {
+    "case": "gcs-20191002T18",
+    "season": "SON",
+    "graphcast": 2.353,
+    "persistence": 7.22,
+    "climatology": 5.616,
+    "share_of_persistence_error_removed": 0.674
+   },
+   {
+    "case": "gcs-20180113T06",
+    "season": "DJF",
+    "graphcast": 2.353,
+    "persistence": 7.362,
+    "climatology": 5.711,
+    "share_of_persistence_error_removed": 0.68
+   },
+   {
+    "case": "gcs-20210302T06",
+    "season": "MAM",
+    "graphcast": 2.371,
+    "persistence": 7.162,
+    "climatology": 6.038,
+    "share_of_persistence_error_removed": 0.669
+   },
+   {
+    "case": "gcs-20181123T06",
+    "season": "SON",
+    "graphcast": 2.371,
+    "persistence": 7.209,
+    "climatology": 5.673,
+    "share_of_persistence_error_removed": 0.671
+   },
+   {
+    "case": "gcs-20220923T18",
+    "season": "SON",
+    "graphcast": 2.435,
+    "persistence": 7.633,
+    "climatology": 5.719,
+    "share_of_persistence_error_removed": 0.681
+   },
+   {
+    "case": "gcs-20210505T18",
+    "season": "MAM",
+    "graphcast": 2.46,
+    "persistence": 7.976,
+    "climatology": 5.497,
+    "share_of_persistence_error_removed": 0.692
+   },
+   {
+    "case": "gcs-20220701T06",
+    "season": "JJA",
+    "graphcast": 2.478,
+    "persistence": 6.957,
+    "climatology": 5.439,
+    "share_of_persistence_error_removed": 0.644
+   },
+   {
+    "case": "gcs-20190224T06",
+    "season": "DJF",
+    "graphcast": 2.594,
+    "persistence": 7.283,
+    "climatology": 5.759,
+    "share_of_persistence_error_removed": 0.644
+   },
+   {
+    "case": "gcs-20191222T06",
+    "season": "DJF",
+    "graphcast": 2.634,
+    "persistence": 7.227,
+    "climatology": 5.387,
+    "share_of_persistence_error_removed": 0.636
+   }
+  ],
+  "5": [
+   {
+    "case": "gcs-20220219T18",
+    "season": "DJF",
+    "graphcast": 3.036,
+    "persistence": 7.882,
+    "climatology": 5.335,
+    "share_of_persistence_error_removed": 0.615
+   },
+   {
+    "case": "gcs-20220426T06",
+    "season": "MAM",
+    "graphcast": 3.306,
+    "persistence": 7.813,
+    "climatology": 5.298,
+    "share_of_persistence_error_removed": 0.577
+   },
+   {
+    "case": "gcs-20200107T18",
+    "season": "DJF",
+    "graphcast": 3.319,
+    "persistence": 7.778,
+    "climatology": 5.576,
+    "share_of_persistence_error_removed": 0.573
+   },
+   {
+    "case": "gcs-20210828T18",
+    "season": "JJA",
+    "graphcast": 3.399,
+    "persistence": 7.608,
+    "climatology": 5.327,
+    "share_of_persistence_error_removed": 0.553
+   },
+   {
+    "case": "gcs-20180810T06",
+    "season": "JJA",
+    "graphcast": 3.417,
+    "persistence": 7.095,
+    "climatology": 5.221,
+    "share_of_persistence_error_removed": 0.518
+   },
+   {
+    "case": "gcs-20180113T06",
+    "season": "DJF",
+    "graphcast": 3.421,
+    "persistence": 7.843,
+    "climatology": 5.539,
+    "share_of_persistence_error_removed": 0.564
+   },
+   {
+    "case": "gcs-20221220T18",
+    "season": "DJF",
+    "graphcast": 3.422,
+    "persistence": 7.686,
+    "climatology": 5.652,
+    "share_of_persistence_error_removed": 0.555
+   },
+   {
+    "case": "gcs-20180609T18",
+    "season": "JJA",
+    "graphcast": 3.432,
+    "persistence": 8.201,
+    "climatology": 5.893,
+    "share_of_persistence_error_removed": 0.582
+   },
+   {
+    "case": "gcs-20180315T18",
+    "season": "MAM",
+    "graphcast": 3.444,
+    "persistence": 8.074,
+    "climatology": 6.202,
+    "share_of_persistence_error_removed": 0.573
+   },
+   {
+    "case": "gcs-20201107T18",
+    "season": "SON",
+    "graphcast": 3.461,
+    "persistence": 7.814,
+    "climatology": 5.33,
+    "share_of_persistence_error_removed": 0.557
+   },
+   {
+    "case": "gcs-20210505T18",
+    "season": "MAM",
+    "graphcast": 3.525,
+    "persistence": 7.248,
+    "climatology": 5.705,
+    "share_of_persistence_error_removed": 0.514
+   },
+   {
+    "case": "gcs-20181123T06",
+    "season": "SON",
+    "graphcast": 3.541,
+    "persistence": 7.409,
+    "climatology": 5.688,
+    "share_of_persistence_error_removed": 0.522
+   },
+   {
+    "case": "gcs-20220701T06",
+    "season": "JJA",
+    "graphcast": 3.557,
+    "persistence": 7.196,
+    "climatology": 5.546,
+    "share_of_persistence_error_removed": 0.506
+   },
+   {
+    "case": "gcs-20210302T06",
+    "season": "MAM",
+    "graphcast": 3.558,
+    "persistence": 7.913,
+    "climatology": 5.769,
+    "share_of_persistence_error_removed": 0.55
+   },
+   {
+    "case": "gcs-20190726T18",
+    "season": "JJA",
+    "graphcast": 3.565,
+    "persistence": 7.675,
+    "climatology": 5.561,
+    "share_of_persistence_error_removed": 0.536
+   },
+   {
+    "case": "gcs-20220923T18",
+    "season": "SON",
+    "graphcast": 3.569,
+    "persistence": 7.677,
+    "climatology": 5.764,
+    "share_of_persistence_error_removed": 0.535
+   },
+   {
+    "case": "gcs-20191002T18",
+    "season": "SON",
+    "graphcast": 3.593,
+    "persistence": 7.977,
+    "climatology": 5.922,
+    "share_of_persistence_error_removed": 0.55
+   },
+   {
+    "case": "gcs-20211019T06",
+    "season": "SON",
+    "graphcast": 3.61,
+    "persistence": 7.46,
+    "climatology": 5.782,
+    "share_of_persistence_error_removed": 0.516
+   },
+   {
+    "case": "gcs-20200925T06",
+    "season": "SON",
+    "graphcast": 3.627,
+    "persistence": 8.246,
+    "climatology": 5.936,
+    "share_of_persistence_error_removed": 0.56
+   },
+   {
+    "case": "gcs-20190511T06",
+    "season": "MAM",
+    "graphcast": 3.757,
+    "persistence": 8.009,
+    "climatology": 5.576,
+    "share_of_persistence_error_removed": 0.531
+   },
+   {
+    "case": "gcs-20190224T06",
+    "season": "DJF",
+    "graphcast": 3.777,
+    "persistence": 8.148,
+    "climatology": 5.761,
+    "share_of_persistence_error_removed": 0.536
+   },
+   {
+    "case": "gcs-20200621T06",
+    "season": "JJA",
+    "graphcast": 3.815,
+    "persistence": 7.413,
+    "climatology": 5.479,
+    "share_of_persistence_error_removed": 0.485
+   },
+   {
+    "case": "gcs-20200414T18",
+    "season": "MAM",
+    "graphcast": 4.036,
+    "persistence": 8.171,
+    "climatology": 6.013,
+    "share_of_persistence_error_removed": 0.506
+   },
+   {
+    "case": "gcs-20191222T06",
+    "season": "DJF",
+    "graphcast": 4.182,
+    "persistence": 7.771,
+    "climatology": 5.661,
+    "share_of_persistence_error_removed": 0.462
+   }
+  ],
+  "7": [
+   {
+    "case": "gcs-20220701T06",
+    "season": "JJA",
+    "graphcast": 4.13,
+    "persistence": 7.895,
+    "climatology": 5.75,
+    "share_of_persistence_error_removed": 0.477
+   },
+   {
+    "case": "gcs-20200107T18",
+    "season": "DJF",
+    "graphcast": 4.258,
+    "persistence": 7.421,
+    "climatology": 5.344,
+    "share_of_persistence_error_removed": 0.426
+   },
+   {
+    "case": "gcs-20220219T18",
+    "season": "DJF",
+    "graphcast": 4.275,
+    "persistence": 7.827,
+    "climatology": 5.422,
+    "share_of_persistence_error_removed": 0.454
+   },
+   {
+    "case": "gcs-20180609T18",
+    "season": "JJA",
+    "graphcast": 4.507,
+    "persistence": 8.484,
+    "climatology": 5.898,
+    "share_of_persistence_error_removed": 0.469
+   },
+   {
+    "case": "gcs-20220426T06",
+    "season": "MAM",
+    "graphcast": 4.579,
+    "persistence": 8.401,
+    "climatology": 5.503,
+    "share_of_persistence_error_removed": 0.455
+   },
+   {
+    "case": "gcs-20191002T18",
+    "season": "SON",
+    "graphcast": 4.719,
+    "persistence": 8.162,
+    "climatology": 5.715,
+    "share_of_persistence_error_removed": 0.422
+   },
+   {
+    "case": "gcs-20181123T06",
+    "season": "SON",
+    "graphcast": 4.748,
+    "persistence": 7.23,
+    "climatology": 5.693,
+    "share_of_persistence_error_removed": 0.343
+   },
+   {
+    "case": "gcs-20211019T06",
+    "season": "SON",
+    "graphcast": 4.772,
+    "persistence": 7.61,
+    "climatology": 5.591,
+    "share_of_persistence_error_removed": 0.373
+   },
+   {
+    "case": "gcs-20210828T18",
+    "season": "JJA",
+    "graphcast": 4.773,
+    "persistence": 7.608,
+    "climatology": 5.68,
+    "share_of_persistence_error_removed": 0.373
+   },
+   {
+    "case": "gcs-20201107T18",
+    "season": "SON",
+    "graphcast": 4.802,
+    "persistence": 8.219,
+    "climatology": 5.594,
+    "share_of_persistence_error_removed": 0.416
+   },
+   {
+    "case": "gcs-20210505T18",
+    "season": "MAM",
+    "graphcast": 4.804,
+    "persistence": 7.689,
+    "climatology": 5.537,
+    "share_of_persistence_error_removed": 0.375
+   },
+   {
+    "case": "gcs-20220923T18",
+    "season": "SON",
+    "graphcast": 4.845,
+    "persistence": 8.23,
+    "climatology": 5.89,
+    "share_of_persistence_error_removed": 0.411
+   },
+   {
+    "case": "gcs-20200621T06",
+    "season": "JJA",
+    "graphcast": 4.982,
+    "persistence": 7.832,
+    "climatology": 5.703,
+    "share_of_persistence_error_removed": 0.364
+   },
+   {
+    "case": "gcs-20190726T18",
+    "season": "JJA",
+    "graphcast": 4.996,
+    "persistence": 7.719,
+    "climatology": 5.714,
+    "share_of_persistence_error_removed": 0.353
+   },
+   {
+    "case": "gcs-20221220T18",
+    "season": "DJF",
+    "graphcast": 4.997,
+    "persistence": 8.185,
+    "climatology": 5.531,
+    "share_of_persistence_error_removed": 0.39
+   },
+   {
+    "case": "gcs-20180315T18",
+    "season": "MAM",
+    "graphcast": 5.107,
+    "persistence": 7.965,
+    "climatology": 6.03,
+    "share_of_persistence_error_removed": 0.359
+   },
+   {
+    "case": "gcs-20210302T06",
+    "season": "MAM",
+    "graphcast": 5.122,
+    "persistence": 8.142,
+    "climatology": 5.814,
+    "share_of_persistence_error_removed": 0.371
+   },
+   {
+    "case": "gcs-20180810T06",
+    "season": "JJA",
+    "graphcast": 5.147,
+    "persistence": 7.955,
+    "climatology": 5.312,
+    "share_of_persistence_error_removed": 0.353
+   },
+   {
+    "case": "gcs-20200925T06",
+    "season": "SON",
+    "graphcast": 5.237,
+    "persistence": 8.004,
+    "climatology": 5.779,
+    "share_of_persistence_error_removed": 0.346
+   },
+   {
+    "case": "gcs-20180113T06",
+    "season": "DJF",
+    "graphcast": 5.249,
+    "persistence": 8.05,
+    "climatology": 5.213,
+    "share_of_persistence_error_removed": 0.348
+   },
+   {
+    "case": "gcs-20191222T06",
+    "season": "DJF",
+    "graphcast": 5.252,
+    "persistence": 8.226,
+    "climatology": 5.567,
+    "share_of_persistence_error_removed": 0.362
+   },
+   {
+    "case": "gcs-20190511T06",
+    "season": "MAM",
+    "graphcast": 5.362,
+    "persistence": 7.917,
+    "climatology": 5.503,
+    "share_of_persistence_error_removed": 0.323
+   },
+   {
+    "case": "gcs-20190224T06",
+    "season": "DJF",
+    "graphcast": 5.427,
+    "persistence": 8.252,
+    "climatology": 5.7,
+    "share_of_persistence_error_removed": 0.342
+   },
+   {
+    "case": "gcs-20200414T18",
+    "season": "MAM",
+    "graphcast": 5.435,
+    "persistence": 7.937,
+    "climatology": 5.594,
+    "share_of_persistence_error_removed": 0.315
+   }
+  ],
+  "10": [
+   {
+    "case": "gcs-20210505T18",
+    "season": "MAM",
+    "graphcast": 5.681,
+    "persistence": 7.852,
+    "climatology": 5.674,
+    "share_of_persistence_error_removed": 0.276
+   },
+   {
+    "case": "gcs-20220219T18",
+    "season": "DJF",
+    "graphcast": 5.744,
+    "persistence": 8.054,
+    "climatology": 5.704,
+    "share_of_persistence_error_removed": 0.287
+   },
+   {
+    "case": "gcs-20180609T18",
+    "season": "JJA",
+    "graphcast": 5.825,
+    "persistence": 7.738,
+    "climatology": 5.53,
+    "share_of_persistence_error_removed": 0.247
+   },
+   {
+    "case": "gcs-20200621T06",
+    "season": "JJA",
+    "graphcast": 5.865,
+    "persistence": 8.164,
+    "climatology": 5.63,
+    "share_of_persistence_error_removed": 0.282
+   },
+   {
+    "case": "gcs-20190726T18",
+    "season": "JJA",
+    "graphcast": 5.971,
+    "persistence": 7.362,
+    "climatology": 5.5,
+    "share_of_persistence_error_removed": 0.189
+   },
+   {
+    "case": "gcs-20180810T06",
+    "season": "JJA",
+    "graphcast": 5.978,
+    "persistence": 8.124,
+    "climatology": 5.329,
+    "share_of_persistence_error_removed": 0.264
+   },
+   {
+    "case": "gcs-20191002T18",
+    "season": "SON",
+    "graphcast": 5.996,
+    "persistence": 7.625,
+    "climatology": 5.65,
+    "share_of_persistence_error_removed": 0.214
+   },
+   {
+    "case": "gcs-20201107T18",
+    "season": "SON",
+    "graphcast": 6.003,
+    "persistence": 8.036,
+    "climatology": 5.555,
+    "share_of_persistence_error_removed": 0.253
+   },
+   {
+    "case": "gcs-20200414T18",
+    "season": "MAM",
+    "graphcast": 6.005,
+    "persistence": 7.805,
+    "climatology": 5.47,
+    "share_of_persistence_error_removed": 0.231
+   },
+   {
+    "case": "gcs-20221220T18",
+    "season": "DJF",
+    "graphcast": 6.02,
+    "persistence": 7.513,
+    "climatology": 5.362,
+    "share_of_persistence_error_removed": 0.199
+   },
+   {
+    "case": "gcs-20200107T18",
+    "season": "DJF",
+    "graphcast": 6.09,
+    "persistence": 8.684,
+    "climatology": 5.925,
+    "share_of_persistence_error_removed": 0.299
+   },
+   {
+    "case": "gcs-20220426T06",
+    "season": "MAM",
+    "graphcast": 6.215,
+    "persistence": 8.078,
+    "climatology": 5.463,
+    "share_of_persistence_error_removed": 0.231
+   },
+   {
+    "case": "gcs-20181123T06",
+    "season": "SON",
+    "graphcast": 6.252,
+    "persistence": 8.015,
+    "climatology": 5.816,
+    "share_of_persistence_error_removed": 0.22
+   },
+   {
+    "case": "gcs-20211019T06",
+    "season": "SON",
+    "graphcast": 6.324,
+    "persistence": 8.304,
+    "climatology": 5.73,
+    "share_of_persistence_error_removed": 0.238
+   },
+   {
+    "case": "gcs-20180315T18",
+    "season": "MAM",
+    "graphcast": 6.346,
+    "persistence": 7.959,
+    "climatology": 5.539,
+    "share_of_persistence_error_removed": 0.203
+   },
+   {
+    "case": "gcs-20220701T06",
+    "season": "JJA",
+    "graphcast": 6.415,
+    "persistence": 7.646,
+    "climatology": 5.472,
+    "share_of_persistence_error_removed": 0.161
+   },
+   {
+    "case": "gcs-20210828T18",
+    "season": "JJA",
+    "graphcast": 6.424,
+    "persistence": 7.757,
+    "climatology": 5.795,
+    "share_of_persistence_error_removed": 0.172
+   },
+   {
+    "case": "gcs-20200925T06",
+    "season": "SON",
+    "graphcast": 6.424,
+    "persistence": 7.639,
+    "climatology": 5.465,
+    "share_of_persistence_error_removed": 0.159
+   },
+   {
+    "case": "gcs-20191222T06",
+    "season": "DJF",
+    "graphcast": 6.426,
+    "persistence": 8.043,
+    "climatology": 5.634,
+    "share_of_persistence_error_removed": 0.201
+   },
+   {
+    "case": "gcs-20190224T06",
+    "season": "DJF",
+    "graphcast": 6.448,
+    "persistence": 8.822,
+    "climatology": 5.783,
+    "share_of_persistence_error_removed": 0.269
+   },
+   {
+    "case": "gcs-20180113T06",
+    "season": "DJF",
+    "graphcast": 6.501,
+    "persistence": 7.468,
+    "climatology": 5.299,
+    "share_of_persistence_error_removed": 0.129
+   },
+   {
+    "case": "gcs-20190511T06",
+    "season": "MAM",
+    "graphcast": 6.583,
+    "persistence": 7.821,
+    "climatology": 5.68,
+    "share_of_persistence_error_removed": 0.158
+   },
+   {
+    "case": "gcs-20220923T18",
+    "season": "SON",
+    "graphcast": 6.715,
+    "persistence": 7.774,
+    "climatology": 5.827,
+    "share_of_persistence_error_removed": 0.136
+   },
+   {
+    "case": "gcs-20210302T06",
+    "season": "MAM",
+    "graphcast": 6.99,
+    "persistence": 8.209,
+    "climatology": 5.713,
+    "share_of_persistence_error_removed": 0.148
+   }
+  ]
+ },
+ "regions_where_a_baseline_wins_to_the_end": [
+  {
+   "case": "gcs-20180113T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 150
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20180113T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "south_america",
+   "baseline": "persistence",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20180315T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 156
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 138
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "australia",
+   "baseline": "persistence",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20180609T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "tropics",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "arctic",
+   "baseline": "persistence",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "north_america",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20180810T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20181123T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 138
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "antarctic",
+   "baseline": "persistence",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 156
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "europe",
+   "baseline": "persistence",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20190224T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 150
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 132
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20190511T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "australia",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20190726T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "australia",
+   "baseline": "persistence",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20191002T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 150
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "arctic",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 132
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "north_america",
+   "baseline": "persistence",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 132
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 126
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "asia",
+   "baseline": "persistence",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20191222T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 150
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 132
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "europe",
+   "baseline": "persistence",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "africa",
+   "baseline": "persistence",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20200107T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 150
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "australia",
+   "baseline": "persistence",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20200414T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 138
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "tropics",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 156
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "north_america",
+   "baseline": "persistence",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20200621T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "tropics",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 162
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "europe",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "australia",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20200925T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 144
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20201107T18",
+   "region": "australia",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210302T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "arctic",
+   "baseline": "persistence",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 156
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210505T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "arctic",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "north_america",
+   "baseline": "persistence",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20210828T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20211019T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20220219T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 168
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 222
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20220426T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 216
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "south_america",
+   "baseline": "persistence",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "europe",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20220701T06",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "northern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 204
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 174
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 198
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 192
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 228
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "africa",
+   "baseline": "climatology",
+   "from_lead_hours": 240
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "asia",
+   "baseline": "climatology",
+   "from_lead_hours": 234
+  },
+  {
+   "case": "gcs-20220923T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "global",
+   "baseline": "climatology",
+   "from_lead_hours": 186
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "southern_extratropics",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "arctic",
+   "baseline": "climatology",
+   "from_lead_hours": 150
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "antarctic",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "north_america",
+   "baseline": "climatology",
+   "from_lead_hours": 210
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "south_america",
+   "baseline": "climatology",
+   "from_lead_hours": 180
+  },
+  {
+   "case": "gcs-20221220T18",
+   "region": "australia",
+   "baseline": "climatology",
+   "from_lead_hours": 156
+  }
+ ],
+ "case_region_pairs_checked": 576,
+ "share_of_globe_worse_than_persistence_by_day": {
+  "1": 0.0009,
+  "2": 0.0007,
+  "3": 0.0007,
+  "5": 0.0012,
+  "7": 0.0059,
+  "10": 0.049
+ },
+ "graphcast_bias": {
+  "wind10m_speed": {
+   "global": {
+    "1": {
+     "mean": -0.1793,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2482,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.2716,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.2696,
+     "same_sign_cases": 24
+    },
+    "10": {
+     "mean": -0.2628,
+     "same_sign_cases": 22
+    }
+   },
+   "tropics": {
+    "1": {
+     "mean": -0.1717,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.198,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.186,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.1283,
+     "same_sign_cases": 21
+    },
+    "10": {
+     "mean": -0.1541,
+     "same_sign_cases": 19
+    }
+   },
+   "northern_extratropics": {
+    "1": {
+     "mean": -0.1846,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2616,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.3058,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.3475,
+     "same_sign_cases": 24
+    },
+    "10": {
+     "mean": -0.2911,
+     "same_sign_cases": 21
+    }
+   },
+   "southern_extratropics": {
+    "1": {
+     "mean": -0.179,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2822,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.3203,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.3292,
+     "same_sign_cases": 21
+    },
+    "10": {
+     "mean": -0.3444,
+     "same_sign_cases": 20
+    }
+   },
+   "arctic": {
+    "1": {
+     "mean": -0.193,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2777,
+     "same_sign_cases": 23
+    },
+    "5": {
+     "mean": -0.3762,
+     "same_sign_cases": 22
+    },
+    "7": {
+     "mean": -0.598,
+     "same_sign_cases": 22
+    },
+    "10": {
+     "mean": -0.3389,
+     "same_sign_cases": 18
+    }
+   },
+   "antarctic": {
+    "1": {
+     "mean": -0.2519,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.4279,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.3677,
+     "same_sign_cases": 23
+    },
+    "7": {
+     "mean": -0.5133,
+     "same_sign_cases": 20
+    },
+    "10": {
+     "mean": -0.4857,
+     "same_sign_cases": 17
+    }
+   },
+   "north_america": {
+    "1": {
+     "mean": -0.1822,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2115,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.2669,
+     "same_sign_cases": 22
+    },
+    "7": {
+     "mean": -0.3167,
+     "same_sign_cases": 21
+    },
+    "10": {
+     "mean": -0.1862,
+     "same_sign_cases": 17
+    }
+   },
+   "south_america": {
+    "1": {
+     "mean": -0.1955,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2219,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.2323,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.2728,
+     "same_sign_cases": 23
+    },
+    "10": {
+     "mean": -0.2305,
+     "same_sign_cases": 20
+    }
+   },
+   "europe": {
+    "1": {
+     "mean": -0.1361,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.1677,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -0.2085,
+     "same_sign_cases": 19
+    },
+    "7": {
+     "mean": -0.2455,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": -0.3853,
+     "same_sign_cases": 20
+    }
+   },
+   "africa": {
+    "1": {
+     "mean": -0.203,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.25,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.2373,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.1987,
+     "same_sign_cases": 23
+    },
+    "10": {
+     "mean": -0.2679,
+     "same_sign_cases": 22
+    }
+   },
+   "asia": {
+    "1": {
+     "mean": -0.1918,
+     "same_sign_cases": 24
+    },
+    "3": {
+     "mean": -0.2196,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": -0.2539,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.2628,
+     "same_sign_cases": 22
+    },
+    "10": {
+     "mean": -0.3296,
+     "same_sign_cases": 23
+    }
+   },
+   "australia": {
+    "1": {
+     "mean": -0.1486,
+     "same_sign_cases": 21
+    },
+    "3": {
+     "mean": -0.1943,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -0.1814,
+     "same_sign_cases": 20
+    },
+    "7": {
+     "mean": -0.2195,
+     "same_sign_cases": 20
+    },
+    "10": {
+     "mean": -0.2999,
+     "same_sign_cases": 18
+    }
+   }
+  },
+  "t2m": {
+   "global": {
+    "1": {
+     "mean": 0.0182,
+     "same_sign_cases": 22
+    },
+    "3": {
+     "mean": 0.0396,
+     "same_sign_cases": 24
+    },
+    "5": {
+     "mean": 0.0855,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": 0.1166,
+     "same_sign_cases": 23
+    },
+    "10": {
+     "mean": 0.1904,
+     "same_sign_cases": 24
+    }
+   },
+   "tropics": {
+    "1": {
+     "mean": 0.0047,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": 0.013,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": 0.0671,
+     "same_sign_cases": 21
+    },
+    "7": {
+     "mean": 0.1533,
+     "same_sign_cases": 24
+    },
+    "10": {
+     "mean": 0.2803,
+     "same_sign_cases": 24
+    }
+   },
+   "northern_extratropics": {
+    "1": {
+     "mean": 0.0221,
+     "same_sign_cases": 17
+    },
+    "3": {
+     "mean": 0.0353,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": 0.0626,
+     "same_sign_cases": 18
+    },
+    "7": {
+     "mean": 0.0614,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": 0.0551,
+     "same_sign_cases": 16
+    }
+   },
+   "southern_extratropics": {
+    "1": {
+     "mean": 0.029,
+     "same_sign_cases": 21
+    },
+    "3": {
+     "mean": 0.0717,
+     "same_sign_cases": 23
+    },
+    "5": {
+     "mean": 0.1289,
+     "same_sign_cases": 23
+    },
+    "7": {
+     "mean": 0.1353,
+     "same_sign_cases": 21
+    },
+    "10": {
+     "mean": 0.2358,
+     "same_sign_cases": 21
+    }
+   },
+   "arctic": {
+    "1": {
+     "mean": 0.0765,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": 0.0754,
+     "same_sign_cases": 14
+    },
+    "5": {
+     "mean": 0.0374,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": -0.0367,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -0.2289,
+     "same_sign_cases": 12
+    }
+   },
+   "antarctic": {
+    "1": {
+     "mean": 0.0497,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": 0.0308,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": 0.1039,
+     "same_sign_cases": 13
+    },
+    "7": {
+     "mean": -0.0622,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -0.1045,
+     "same_sign_cases": 14
+    }
+   },
+   "north_america": {
+    "1": {
+     "mean": 0.0346,
+     "same_sign_cases": 14
+    },
+    "3": {
+     "mean": 0.0488,
+     "same_sign_cases": 14
+    },
+    "5": {
+     "mean": 0.0821,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": -0.0649,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": -0.0564,
+     "same_sign_cases": 16
+    }
+   },
+   "south_america": {
+    "1": {
+     "mean": 0.0448,
+     "same_sign_cases": 17
+    },
+    "3": {
+     "mean": 0.057,
+     "same_sign_cases": 15
+    },
+    "5": {
+     "mean": 0.0638,
+     "same_sign_cases": 15
+    },
+    "7": {
+     "mean": 0.0759,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": 0.2993,
+     "same_sign_cases": 14
+    }
+   },
+   "europe": {
+    "1": {
+     "mean": 0.1282,
+     "same_sign_cases": 19
+    },
+    "3": {
+     "mean": 0.1434,
+     "same_sign_cases": 21
+    },
+    "5": {
+     "mean": 0.2204,
+     "same_sign_cases": 18
+    },
+    "7": {
+     "mean": 0.2282,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": -0.0025,
+     "same_sign_cases": 13
+    }
+   },
+   "africa": {
+    "1": {
+     "mean": -0.0399,
+     "same_sign_cases": 15
+    },
+    "3": {
+     "mean": -0.0568,
+     "same_sign_cases": 17
+    },
+    "5": {
+     "mean": -0.0178,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": -0.0536,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": 0.0385,
+     "same_sign_cases": 13
+    }
+   },
+   "asia": {
+    "1": {
+     "mean": 0.0047,
+     "same_sign_cases": 13
+    },
+    "3": {
+     "mean": 0.0393,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": 0.0917,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": 0.1685,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": 0.0481,
+     "same_sign_cases": 12
+    }
+   },
+   "australia": {
+    "1": {
+     "mean": 0.0053,
+     "same_sign_cases": 12
+    },
+    "3": {
+     "mean": -0.034,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": 0.0246,
+     "same_sign_cases": 13
+    },
+    "7": {
+     "mean": 0.0311,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": 0.1835,
+     "same_sign_cases": 13
+    }
+   }
+  },
+  "mslp": {
+   "global": {
+    "1": {
+     "mean": -0.0845,
+     "same_sign_cases": 21
+    },
+    "3": {
+     "mean": -0.1785,
+     "same_sign_cases": 23
+    },
+    "5": {
+     "mean": -0.2789,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -0.3809,
+     "same_sign_cases": 24
+    },
+    "10": {
+     "mean": -0.5102,
+     "same_sign_cases": 24
+    }
+   },
+   "tropics": {
+    "1": {
+     "mean": -0.1001,
+     "same_sign_cases": 22
+    },
+    "3": {
+     "mean": -0.2347,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -0.4185,
+     "same_sign_cases": 23
+    },
+    "7": {
+     "mean": -0.6349,
+     "same_sign_cases": 24
+    },
+    "10": {
+     "mean": -0.7152,
+     "same_sign_cases": 24
+    }
+   },
+   "northern_extratropics": {
+    "1": {
+     "mean": -0.0482,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": -0.1339,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -0.1249,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": -0.1302,
+     "same_sign_cases": 16
+    },
+    "10": {
+     "mean": -0.2854,
+     "same_sign_cases": 18
+    }
+   },
+   "southern_extratropics": {
+    "1": {
+     "mean": -0.1051,
+     "same_sign_cases": 20
+    },
+    "3": {
+     "mean": -0.1663,
+     "same_sign_cases": 21
+    },
+    "5": {
+     "mean": -0.2895,
+     "same_sign_cases": 22
+    },
+    "7": {
+     "mean": -0.3711,
+     "same_sign_cases": 21
+    },
+    "10": {
+     "mean": -0.5227,
+     "same_sign_cases": 20
+    }
+   },
+   "arctic": {
+    "1": {
+     "mean": -0.0031,
+     "same_sign_cases": 14
+    },
+    "3": {
+     "mean": -0.0785,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": -0.2388,
+     "same_sign_cases": 16
+    },
+    "7": {
+     "mean": 0.7764,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": 1.0053,
+     "same_sign_cases": 16
+    }
+   },
+   "antarctic": {
+    "1": {
+     "mean": -0.0446,
+     "same_sign_cases": 13
+    },
+    "3": {
+     "mean": -0.0237,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": -0.4711,
+     "same_sign_cases": 16
+    },
+    "7": {
+     "mean": -0.7948,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -1.4032,
+     "same_sign_cases": 16
+    }
+   },
+   "north_america": {
+    "1": {
+     "mean": 0.0542,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -0.081,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": 0.0723,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": 0.491,
+     "same_sign_cases": 17
+    },
+    "10": {
+     "mean": 0.5069,
+     "same_sign_cases": 14
+    }
+   },
+   "south_america": {
+    "1": {
+     "mean": -0.048,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -0.2588,
+     "same_sign_cases": 21
+    },
+    "5": {
+     "mean": -0.3391,
+     "same_sign_cases": 18
+    },
+    "7": {
+     "mean": -0.2413,
+     "same_sign_cases": 16
+    },
+    "10": {
+     "mean": -0.6074,
+     "same_sign_cases": 14
+    }
+   },
+   "europe": {
+    "1": {
+     "mean": -0.1132,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -0.293,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": -0.7499,
+     "same_sign_cases": 15
+    },
+    "7": {
+     "mean": -1.2436,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": -1.0251,
+     "same_sign_cases": 13
+    }
+   },
+   "africa": {
+    "1": {
+     "mean": 0.0137,
+     "same_sign_cases": 15
+    },
+    "3": {
+     "mean": -0.2147,
+     "same_sign_cases": 19
+    },
+    "5": {
+     "mean": -0.2704,
+     "same_sign_cases": 20
+    },
+    "7": {
+     "mean": -0.2914,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": -0.0611,
+     "same_sign_cases": 13
+    }
+   },
+   "asia": {
+    "1": {
+     "mean": -0.0895,
+     "same_sign_cases": 17
+    },
+    "3": {
+     "mean": -0.2762,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -0.3757,
+     "same_sign_cases": 19
+    },
+    "7": {
+     "mean": -0.4284,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": -0.7226,
+     "same_sign_cases": 15
+    }
+   },
+   "australia": {
+    "1": {
+     "mean": -0.1056,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -0.117,
+     "same_sign_cases": 19
+    },
+    "5": {
+     "mean": -0.383,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": -0.7113,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": -0.9507,
+     "same_sign_cases": 17
+    }
+   }
+  },
+  "z500": {
+   "global": {
+    "1": {
+     "mean": -0.7174,
+     "same_sign_cases": 21
+    },
+    "3": {
+     "mean": -1.5411,
+     "same_sign_cases": 23
+    },
+    "5": {
+     "mean": -1.833,
+     "same_sign_cases": 24
+    },
+    "7": {
+     "mean": -1.8227,
+     "same_sign_cases": 23
+    },
+    "10": {
+     "mean": -0.8834,
+     "same_sign_cases": 18
+    }
+   },
+   "tropics": {
+    "1": {
+     "mean": -1.0721,
+     "same_sign_cases": 21
+    },
+    "3": {
+     "mean": -2.1706,
+     "same_sign_cases": 23
+    },
+    "5": {
+     "mean": -2.3003,
+     "same_sign_cases": 23
+    },
+    "7": {
+     "mean": -1.7554,
+     "same_sign_cases": 18
+    },
+    "10": {
+     "mean": 1.2903,
+     "same_sign_cases": 16
+    }
+   },
+   "northern_extratropics": {
+    "1": {
+     "mean": -0.4606,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": -1.4479,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -1.7139,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": -2.081,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": -3.1091,
+     "same_sign_cases": 17
+    }
+   },
+   "southern_extratropics": {
+    "1": {
+     "mean": -0.6246,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": -1.0195,
+     "same_sign_cases": 19
+    },
+    "5": {
+     "mean": -1.5045,
+     "same_sign_cases": 21
+    },
+    "7": {
+     "mean": -1.6664,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": -0.9214,
+     "same_sign_cases": 13
+    }
+   },
+   "arctic": {
+    "1": {
+     "mean": 0.2747,
+     "same_sign_cases": 14
+    },
+    "3": {
+     "mean": -0.8141,
+     "same_sign_cases": 14
+    },
+    "5": {
+     "mean": -2.274,
+     "same_sign_cases": 13
+    },
+    "7": {
+     "mean": 2.5617,
+     "same_sign_cases": 12
+    },
+    "10": {
+     "mean": 6.1496,
+     "same_sign_cases": 15
+    }
+   },
+   "antarctic": {
+    "1": {
+     "mean": 0.5592,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": 1.3589,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": -1.1394,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": -5.5048,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": -8.8761,
+     "same_sign_cases": 16
+    }
+   },
+   "north_america": {
+    "1": {
+     "mean": -0.3607,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -1.8904,
+     "same_sign_cases": 17
+    },
+    "5": {
+     "mean": -0.9459,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": 0.204,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": -0.6943,
+     "same_sign_cases": 13
+    }
+   },
+   "south_america": {
+    "1": {
+     "mean": -1.3089,
+     "same_sign_cases": 20
+    },
+    "3": {
+     "mean": -2.7915,
+     "same_sign_cases": 22
+    },
+    "5": {
+     "mean": -2.7792,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": -0.3698,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -0.3484,
+     "same_sign_cases": 13
+    }
+   },
+   "europe": {
+    "1": {
+     "mean": -0.601,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -1.8701,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": -4.8155,
+     "same_sign_cases": 15
+    },
+    "7": {
+     "mean": -8.0229,
+     "same_sign_cases": 15
+    },
+    "10": {
+     "mean": -6.1841,
+     "same_sign_cases": 14
+    }
+   },
+   "africa": {
+    "1": {
+     "mean": -0.6421,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -2.8644,
+     "same_sign_cases": 21
+    },
+    "5": {
+     "mean": -2.4157,
+     "same_sign_cases": 19
+    },
+    "7": {
+     "mean": -1.7255,
+     "same_sign_cases": 16
+    },
+    "10": {
+     "mean": 2.0235,
+     "same_sign_cases": 14
+    }
+   },
+   "asia": {
+    "1": {
+     "mean": -0.6854,
+     "same_sign_cases": 15
+    },
+    "3": {
+     "mean": -1.7996,
+     "same_sign_cases": 20
+    },
+    "5": {
+     "mean": -2.0716,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": -1.1034,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -4.6299,
+     "same_sign_cases": 15
+    }
+   },
+   "australia": {
+    "1": {
+     "mean": -1.7793,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": -2.207,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": -3.2222,
+     "same_sign_cases": 18
+    },
+    "7": {
+     "mean": -5.3512,
+     "same_sign_cases": 17
+    },
+    "10": {
+     "mean": -6.9048,
+     "same_sign_cases": 15
+    }
+   }
+  },
+  "t850": {
+   "global": {
+    "1": {
+     "mean": 0.0202,
+     "same_sign_cases": 21
+    },
+    "3": {
+     "mean": -0.0237,
+     "same_sign_cases": 14
+    },
+    "5": {
+     "mean": -0.0198,
+     "same_sign_cases": 12
+    },
+    "7": {
+     "mean": 0.023,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": 0.1126,
+     "same_sign_cases": 19
+    }
+   },
+   "tropics": {
+    "1": {
+     "mean": 0.0427,
+     "same_sign_cases": 22
+    },
+    "3": {
+     "mean": -0.0209,
+     "same_sign_cases": 15
+    },
+    "5": {
+     "mean": -0.0076,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": 0.0963,
+     "same_sign_cases": 19
+    },
+    "10": {
+     "mean": 0.2331,
+     "same_sign_cases": 21
+    }
+   },
+   "northern_extratropics": {
+    "1": {
+     "mean": 0.0051,
+     "same_sign_cases": 12
+    },
+    "3": {
+     "mean": -0.0331,
+     "same_sign_cases": 17
+    },
+    "5": {
+     "mean": -0.0452,
+     "same_sign_cases": 17
+    },
+    "7": {
+     "mean": -0.033,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -0.0148,
+     "same_sign_cases": 13
+    }
+   },
+   "southern_extratropics": {
+    "1": {
+     "mean": 0.0129,
+     "same_sign_cases": 17
+    },
+    "3": {
+     "mean": -0.0181,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": -0.0075,
+     "same_sign_cases": 12
+    },
+    "7": {
+     "mean": 0.003,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": 0.1171,
+     "same_sign_cases": 18
+    }
+   },
+   "arctic": {
+    "1": {
+     "mean": -0.0422,
+     "same_sign_cases": 15
+    },
+    "3": {
+     "mean": -0.108,
+     "same_sign_cases": 20
+    },
+    "5": {
+     "mean": -0.1526,
+     "same_sign_cases": 16
+    },
+    "7": {
+     "mean": -0.2626,
+     "same_sign_cases": 17
+    },
+    "10": {
+     "mean": -0.2693,
+     "same_sign_cases": 15
+    }
+   },
+   "antarctic": {
+    "1": {
+     "mean": -0.034,
+     "same_sign_cases": 17
+    },
+    "3": {
+     "mean": -0.0548,
+     "same_sign_cases": 15
+    },
+    "5": {
+     "mean": -0.0043,
+     "same_sign_cases": 12
+    },
+    "7": {
+     "mean": -0.1568,
+     "same_sign_cases": 16
+    },
+    "10": {
+     "mean": -0.0765,
+     "same_sign_cases": 14
+    }
+   },
+   "north_america": {
+    "1": {
+     "mean": -0.0404,
+     "same_sign_cases": 16
+    },
+    "3": {
+     "mean": -0.0451,
+     "same_sign_cases": 16
+    },
+    "5": {
+     "mean": -0.0406,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": -0.1504,
+     "same_sign_cases": 13
+    },
+    "10": {
+     "mean": -0.2639,
+     "same_sign_cases": 16
+    }
+   },
+   "south_america": {
+    "1": {
+     "mean": -0.0324,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": -0.0198,
+     "same_sign_cases": 15
+    },
+    "5": {
+     "mean": -0.0057,
+     "same_sign_cases": 12
+    },
+    "7": {
+     "mean": -0.0241,
+     "same_sign_cases": 14
+    },
+    "10": {
+     "mean": 0.2114,
+     "same_sign_cases": 16
+    }
+   },
+   "europe": {
+    "1": {
+     "mean": -0.0152,
+     "same_sign_cases": 12
+    },
+    "3": {
+     "mean": 0.009,
+     "same_sign_cases": 14
+    },
+    "5": {
+     "mean": 0.0665,
+     "same_sign_cases": 13
+    },
+    "7": {
+     "mean": 0.1491,
+     "same_sign_cases": 12
+    },
+    "10": {
+     "mean": 0.1153,
+     "same_sign_cases": 14
+    }
+   },
+   "africa": {
+    "1": {
+     "mean": -0.04,
+     "same_sign_cases": 18
+    },
+    "3": {
+     "mean": -0.0957,
+     "same_sign_cases": 21
+    },
+    "5": {
+     "mean": -0.059,
+     "same_sign_cases": 16
+    },
+    "7": {
+     "mean": -0.0225,
+     "same_sign_cases": 12
+    },
+    "10": {
+     "mean": 0.141,
+     "same_sign_cases": 16
+    }
+   },
+   "asia": {
+    "1": {
+     "mean": 0.0154,
+     "same_sign_cases": 14
+    },
+    "3": {
+     "mean": 0.0514,
+     "same_sign_cases": 15
+    },
+    "5": {
+     "mean": 0.0964,
+     "same_sign_cases": 19
+    },
+    "7": {
+     "mean": 0.1914,
+     "same_sign_cases": 18
+    },
+    "10": {
+     "mean": 0.1443,
+     "same_sign_cases": 13
+    }
+   },
+   "australia": {
+    "1": {
+     "mean": 0.0005,
+     "same_sign_cases": 14
+    },
+    "3": {
+     "mean": -0.0577,
+     "same_sign_cases": 13
+    },
+    "5": {
+     "mean": -0.0151,
+     "same_sign_cases": 14
+    },
+    "7": {
+     "mean": 0.0502,
+     "same_sign_cases": 12
+    },
+    "10": {
+     "mean": 0.055,
+     "same_sign_cases": 14
+    }
+   }
+  }
+ }
+}

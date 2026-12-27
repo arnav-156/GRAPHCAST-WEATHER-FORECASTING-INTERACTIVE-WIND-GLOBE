@@ -1,9 +1,14 @@
 import { useEffect, useMemo, useRef, useState } from "react";
-import { ErrorChart, type MetricRow } from "./ErrorChart.tsx";
+import { Analysis } from "./Analysis.tsx";
+import { get } from "./api.ts";
+import { ErrorChart } from "./ErrorChart.tsx";
 import { ERROR_MAX, ERROR_RAMP, Globe, type Mode, PARTICLE_TIME_FACTOR, SPEED_MAX, SPEED_RAMP } from "./globe.ts";
+import type { CaseInfo, MetricRow } from "./results.ts";
 import { directionFrom, type Grid, WindField } from "./wind.ts";
 
 interface Meta {
+  case: string;
+  data_source: string;
   model: string;
   initialization_time: string;
   steps: number;
@@ -21,33 +26,66 @@ interface Data {
   metrics: MetricRow[];
 }
 
-async function get(url: string): Promise<Response> {
-  const r = await fetch(url);
-  if (!r.ok) throw new Error((await r.json().catch(() => null))?.detail ?? `${url} returned ${r.status}`);
-  return r;
-}
-
-async function load(): Promise<Data> {
-  const [meta, forecast, era5, coast, metrics] = await Promise.all([
-    get("/api/forecast").then((r) => r.json()),
-    get("/api/wind/forecast").then((r) => r.arrayBuffer()),
-    get("/api/wind/era5").then((r) => r.arrayBuffer()),
-    get("/coastline.json").then((r) => r.json()),
-    get("/api/metrics").then((r) => r.json()),
+async function load(id: string, coast: GeoJSON.FeatureCollection): Promise<Data> {
+  const query = `?case=${encodeURIComponent(id)}`;
+  const [meta, forecast, era5, metrics] = await Promise.all([
+    get(`/api/forecast${query}`).then((r) => r.json()),
+    get(`/api/wind/forecast${query}`).then((r) => r.arrayBuffer()),
+    get(`/api/wind/era5${query}`).then((r) => r.arrayBuffer()),
+    get(`/api/metrics${query}`).then((r) => r.json()),
   ]);
   const field = (b: ArrayBuffer) => new WindField(new Int16Array(b), meta.grid, meta.wind_scale);
   return { meta, forecast: field(forecast), era5: field(era5), coast, metrics };
 }
 
 export function App() {
+  const [cases, setCases] = useState<CaseInfo[]>();
+  const [coast, setCoast] = useState<GeoJSON.FeatureCollection>();
+  const [chosen, setChosen] = useState("");
   const [data, setData] = useState<Data>();
   const [error, setError] = useState("");
+  const [view, setView] = useState<"globe" | "analysis">("globe");
+
   useEffect(() => {
-    load().then(setData, (e: Error) => setError(e.message));
+    Promise.all([get("/api/cases").then((r) => r.json()), get("/coastline.json").then((r) => r.json())]).then(
+      ([list, lines]: [CaseInfo[], GeoJSON.FeatureCollection]) => {
+        const ready = list.filter((c) => c.ready);
+        if (!ready.length) return setError("No forecast saved yet. Run scripts/run_forecast.py");
+        setCases(list);
+        setCoast(lines);
+        setChosen(ready[0].id);
+      }, (e: Error) => setError(e.message));
   }, []);
-  if (error) return <p className="status" role="alert">Could not load the forecast. {error}</p>;
-  if (!data) return <p className="status">Loading forecast…</p>;
-  return <Dashboard {...data} />;
+  useEffect(() => {
+    if (!chosen || !coast) return;
+    let current = true; // a slow answer for an earlier choice must not replace a newer one
+    load(chosen, coast).then((d) => { if (current) { setData(d); setError(""); } }, (e: Error) => { if (current) setError(e.message); });
+    return () => { current = false; };
+  }, [chosen, coast]);
+
+  const open = (id: string) => { setChosen(id); setView("globe"); };
+  return (
+    <>
+      <nav className="views" aria-label="View">
+        <div className="segmented" role="group" aria-label="Page">
+          <button aria-pressed={view === "globe"} onClick={() => setView("globe")}>Globe</button>
+          <button aria-pressed={view === "analysis"} disabled={!coast} onClick={() => setView("analysis")}>All start dates</button>
+        </div>
+        {view === "globe" && cases && (
+          <label>Start date <select value={chosen} onChange={(e) => setChosen(e.target.value)}>
+            {[...cases].sort((a, b) => a.id.localeCompare(b.id)).map((c) => <option key={c.id} value={c.id} disabled={!c.ready}>
+              {c.init.slice(0, 10)} {c.init.slice(11, 13)} UTC{c.role === "phase1" ? " (first case)" : ""}{c.ready ? "" : " (not run yet)"}
+            </option>)}
+          </select></label>
+        )}
+        {view === "globe" && data && data.meta.case !== chosen && !error && <span role="status">Loading…</span>}
+      </nav>
+      {view === "analysis" && coast ? <Analysis coast={coast} onOpen={open} />
+        : error ? <p className="status" role="alert">Could not load the forecast. {error}</p>
+        : data ? <Dashboard key={data.meta.case} {...data} />
+        : <p className="status">Loading forecast…</p>}
+    </>
+  );
 }
 
 const utc = (ms: number) =>
@@ -115,6 +153,7 @@ function Dashboard({ meta, forecast, era5, coast, metrics }: Data) {
           <dt>Model</dt><dd>GraphCast small, 1°</dd>
           <dt>Started from</dt><dd>{utc(init)}</dd>
           <dt>Horizon</dt><dd>{meta.steps * 6 / 24} days, {meta.steps} steps of 6 h</dd>
+          <dt>Start data</dt><dd>{meta.data_source}</dd>
           <dt>Computed on</dt><dd>{meta.device.platform.toUpperCase()} in {Math.round(meta.seconds_total_inference / 60)} min</dd>
         </dl>
         <label className="row">Particles

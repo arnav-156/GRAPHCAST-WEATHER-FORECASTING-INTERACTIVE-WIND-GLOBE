@@ -8,6 +8,7 @@
   --accent: #338ced;
   --graphcast: #338ced;
   --persistence: #e76624;
+  --climatology: #00a888;
   font: 14px/1.45 system-ui, "Segoe UI", sans-serif;
   font-variant-numeric: tabular-nums;
 }
@@ -17,7 +18,23 @@ body { background: var(--bg); color: var(--text); }
 h1 { font-size: 20px; line-height: 1.2; }
 h2 { font-size: 15px; }
 
-.app { position: relative; height: 100dvh; min-height: 560px; overflow: hidden; }
+.views { display: flex; gap: 16px; align-items: center; height: 48px; padding: 0 16px; border-bottom: 1px solid var(--line); }
+.views .segmented button { padding-inline: 14px; white-space: nowrap; }
+.app { position: relative; height: calc(100dvh - 48px); min-height: 560px; overflow: hidden; }
+
+.analysis { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 480px), 1fr)); gap: 16px; padding: 16px; max-width: 1400px; margin: auto; }
+.analysis > .badge, .analysis > .filters, .analysis > p { grid-column: 1 / -1; }
+.analysis .panel { position: static; display: grid; gap: 12px; align-content: start; }
+.analysis canvas { width: 100%; display: block; border-radius: 4px; }
+.filters { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.regions :is(th, td):not(:first-child) { padding-left: 8px; white-space: nowrap; }
+.regions .worse { color: #eb6263; }
+.regions .unclear { color: var(--muted); }
+.regions .chosen { background: #232a35; }
+.case { cursor: pointer; }
+.case rect { fill: transparent; }
+.case:hover rect, .case:focus-visible rect { fill: rgb(255 255 255 / 0.07); }
+
 .globe { position: absolute; inset: 0 316px 112px 316px; cursor: grab; touch-action: none; }
 .globe:active { cursor: grabbing; }
 .globe canvas { display: block; }
@@ -63,9 +80,15 @@ svg .cursor { stroke: var(--muted); }
 svg path { fill: none; stroke-width: 2; stroke-linejoin: round; }
 svg path.graphcast { stroke: var(--graphcast); }
 svg path.persistence { stroke: var(--persistence); }
+svg path.climatology { stroke: var(--climatology); }
+svg path.band { stroke: none; opacity: 0.2; }
+svg path.band.graphcast { fill: var(--graphcast); }
+svg path.band.persistence { fill: var(--persistence); }
+svg path.band.climatology { fill: var(--climatology); }
 svg circle { stroke: #14181f; stroke-width: 2; }
 svg circle.graphcast, i.graphcast { fill: var(--graphcast); background: var(--graphcast); }
 svg circle.persistence, i.persistence { fill: var(--persistence); background: var(--persistence); }
+svg circle.climatology, i.climatology { fill: var(--climatology); background: var(--climatology); }
 .key i { display: inline-block; width: 12px; height: 3px; border-radius: 2px; margin-right: 8px; vertical-align: middle; }
 summary { cursor: pointer; }
 table { width: 100%; border-collapse: collapse; margin-top: 8px; }

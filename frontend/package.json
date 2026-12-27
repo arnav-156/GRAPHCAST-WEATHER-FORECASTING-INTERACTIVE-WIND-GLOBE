@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "node node_modules/vite/bin/vite.js",
     "build": "node node_modules/typescript/bin/tsc --noEmit && node node_modules/vite/bin/vite.js build",
-    "test": "node --experimental-strip-types --test src/wind.test.ts"
+    "test": "node --experimental-strip-types --test src/wind.test.ts src/results.test.ts"
   },
   "dependencies": {
     "react": "^19.3.1",

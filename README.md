@@ -6,7 +6,7 @@ predicted 10 m wind on a globe you can turn, zoom and scrub through time.
 
 ![The globe](docs/globe.jpg)
 
-The forecast is **historical**: it starts from 1 January 2022, 06:00 UTC. It is not live weather.
+The forecasts are **historical**, from start dates between 2018 and 2022. This is not live weather.
 
 ## Run it
 
@@ -20,7 +20,7 @@ The last command downloads 1.06 GB, runs the model, scores it, builds the page a
 Later runs skip finished stages. Needs Node.js 20+ to build the page. More in
 [docs/INSTALLATION.md](docs/INSTALLATION.md).
 
-## Results
+## Results of the first forecast
 
 Global average 10 m wind-speed error against ERA5, for this one forecast:
 
@@ -37,10 +37,32 @@ Global average 10 m wind-speed error against ERA5, for this one forecast:
 
 The forecast beats the baseline at all 40 steps, but by day 10 most of the advantage is gone. Its winds
 are slightly too weak on average, more so at longer leads. One start date is a case study, not a
-measure of typical skill: see [docs/EVALUATION.md](docs/EVALUATION.md).
+measure of typical skill: see below, and [docs/EVALUATION.md](docs/EVALUATION.md).
 
 The 40 steps took 109 minutes on an i5-11400H **CPU** that was also busy with other work, using
-2.1 GB of memory. No GPU was used.
+2.1 GB of memory.
+
+## Results over 24 start dates
+
+The same forecast was then made from 24 dates between 2018 and 2022, fixed in advance. Mean 10 m wind-speed error:
+
+| Lead | GraphCast | "Nothing changes" | Long-term average |
+|---|---:|---:|---:|
+| Day 1 | 0.60 m/s | 2.03 | 1.88 |
+| Day 3 | 0.93 | 2.48 | 1.89 |
+| Day 5 | 1.33 | 2.56 | 1.88 |
+| Day 7 | 1.72 | 2.60 | 1.88 |
+| Day 10 | 2.10 | 2.62 | **1.87** |
+
+![Error over ten days, 24 start dates](outputs/plots/phase2/error_by_lead.png)
+
+GraphCast beats "nothing changes" on every date at every day. The long-term average for the time of year overtakes it
+between days 7 and 10, and wins at day 10 on all 24 dates. Regions, other fields and failures are in
+[docs/PHASE2_RESULTS.md](docs/PHASE2_RESULTS.md).
+
+On an RTX 3050 laptop GPU a forecast takes about 35 seconds to compute after the first, against 37 to 51 minutes on the
+CPU ([benchmark](docs/PHASE2_BENCHMARK.md)). To repeat the experiment, follow
+[docs/PHASE2_ENGINEERING_LOG.md](docs/PHASE2_ENGINEERING_LOG.md); each step can be interrupted and resumed.
 
 ## How it stays honest
 
@@ -59,7 +81,10 @@ The 40 steps took 109 minutes on an i5-11400H **CPU** that was also busy with ot
 [Data and licences](data/README.md) ·
 [Decisions](docs/DECISIONS.md) ·
 [Limitations](docs/KNOWN_LIMITATIONS.md) ·
-[Final audit](docs/FINAL_AUDIT.md)
+[Final audit](docs/FINAL_AUDIT.md) ·
+[24 dates: results](docs/PHASE2_RESULTS.md) ·
+[limitations](docs/PHASE2_LIMITATIONS.md) ·
+[audit](docs/PHASE2_FINAL_AUDIT.md)
 
 ## Licences
 
